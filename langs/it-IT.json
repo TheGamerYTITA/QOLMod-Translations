@@ -13,6 +13,15 @@
             "glow-enabled": true,
             "glow-col": 98,
             "death-effect-id": 20
+
+            "username": "TheGamerYTITA",
+            "account-id": 27571261,
+            "icon-id": 107,
+            "primary-col": 1,
+            "secondary-col": 9,
+            "glow-enabled": true,
+            "glow-col": 98,
+            "death-effect-id": 20
         }
     ],
     "font": "lexend.fnt",
