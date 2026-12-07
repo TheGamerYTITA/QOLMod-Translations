@@ -789,6 +789,7 @@
             "menu-snow": "Aggiunge la neve alla schermata del titolo",
             "show-hitboxes/circle-player-hitbox": "Mostra la raramente utilizzata hitbox circolare sul giocatore",
             "startpos-switcher/layout": "Sposta la posizione dell'interfaccia utente del selettore di startpos"
+            "best-in-percentage/hide-from-startpos": "Nasconde la percentuale mentre si gioca con una startpos"
         }
     }
 }
